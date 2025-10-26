@@ -3,3 +3,5 @@ Leonid Chernyavsky
 
 Выполняю практическую работу №3
 Performing practical work №3
+
+--- Изменено в main (C2) ---
